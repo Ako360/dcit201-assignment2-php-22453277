@@ -98,5 +98,3 @@ Cannot instantiate ReportExporter: Cannot instantiate abstract class ReportExpor
 ### Question 4: Abstraction
 `export()` is `final` to lock the template workflow (header -> rows -> footer), while `formatHeader()` and `formatRow()` are `abstract` so subclasses define format-specific output. The interface sets the export contract, the abstract class provides shared skeleton logic, and the trait reuses timestamp formatting across hierarchies.
 
-## AI Usage Statement
-Used an AI assistant to draft boilerplate PHP structure and verify OOP edge cases; all code was reviewed and tested manually.
